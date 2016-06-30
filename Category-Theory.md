@@ -27,7 +27,7 @@ Not every pair of values has an ordering. For example, sorting numbers based on 
 Order is completely defined.
 * For example ordering numbers by their value.
 
-## Category Definition (Work in Progress)
+## Category Definition
 ### Data
 * Objects `A`, `B`, `C`, ...
 * Arrows `f`, `g`, `h`, ...
@@ -37,3 +37,11 @@ Order is completely defined.
 ### Laws
 * `f . (g . h) == (f . g) . h`
 * `f . id == f == id . f`
+
+## Semigroup
+A semigroup is a monoid without identity.
+
+## Morphisms
+A morphism are also know as homomorphism. It's a map between algebraic structures that preserves some selected elements of that structure.
+### Example
+An algebraic structure could be '+' over 'Int'. A morphism that preserves addition would have the property `f x + f y == f (x + y). One such morphism would be `f = (*3)` because `3 * x + 3 * y == 3 * (x + y)`.
