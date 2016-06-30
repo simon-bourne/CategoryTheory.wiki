@@ -63,4 +63,9 @@ or
 fmap :: (Maybe a -> b) -> [Maybe a] -> [b]
 fmap f xs = f xs = f <$> (const Nothing <$> xs)
 ```
-The general type of both of these functions is `fmap :: Functor f => (a -> b) -> f a -> f b`, which is the same as the `Functor` typeclass, so there's no way to say when to use these over the other instances.
+The general type of both of these functions is `fmap :: Functor f => (a -> b) -> f a -> f b`, which is the same as `fmap` in the `Functor` typeclass, so there's no way to say when to use these over the other instances. We'd need a new typeclass:
+```
+class ProperFunctor f1 f2 where
+    fmap :: (f1 a -> b) -> f1 a -> f2 b
+```
+This would only work for proper subsets of `Hask`.
