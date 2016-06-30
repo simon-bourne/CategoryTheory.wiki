@@ -29,10 +29,10 @@ Order is completely defined.
 
 ## Category Definition (Work in Progress)
 ### Data
-Objects `A`, `B`, `C`, ...
-Arrows `f`, `g`, `h`, ...
-Composition `. : (a -> b) -> (b -> c)-> (a -> c)`
-Identity `id : a -> a`
+* Objects `A`, `B`, `C`, ...
+* Arrows `f`, `g`, `h`, ...
+* Composition `. : (a -> b) -> (b -> c)-> (a -> c)`
+* Identity `id : a -> a`
 ### Laws
 * `f . (g . h) == (f . g) . h`
 * `f . id == f == id . f`
