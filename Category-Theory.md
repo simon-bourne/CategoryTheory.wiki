@@ -26,3 +26,13 @@ Not every pair of values has an ordering. For example, sorting numbers based on 
 ### Total Order
 Order is completely defined.
 * For example ordering numbers by their value.
+
+## Category Definition (Work in Progress)
+### Data
+Objects `A`, `B`, `C`, ...
+Arrows `f`, `g`, `h`, ...
+Composition `. : (a -> b) -> (b -> c)-> (a -> c)`
+Identity `id : a -> a`
+### Laws
+* `f . (g . h) == (f . g) . h`
+* `f . id == f == id . f`
