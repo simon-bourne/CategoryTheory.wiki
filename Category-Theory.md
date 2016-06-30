@@ -56,7 +56,7 @@ One category in Haskell is `Hask`, made of objects which are Haskell types and a
 
 ```
 fmap' :: (Maybe a -> b) -> [Maybe a] -> [b]
-fmap' = fmap
+fmap' = map
 ```
 or
 ```
