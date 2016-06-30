@@ -55,17 +55,17 @@ An endofunctor is a mapping from a category to the same category. An endofunctor
 One category in Haskell is `Hask`, made of objects which are Haskell types and arrows which are functions. The `Functor` typeclass maps from `Hask` to some subset of `Hask`. A functor could also be a mapping between subsets of `Hask`, like `Maybe a` to `[a]`. For example:
 
 ```
-fmap :: (Maybe a -> b) -> [Maybe a] -> [b]
-fmap = fmap -- Different fmap selected by typeclass.
+fmap' :: (Maybe a -> b) -> [Maybe a] -> [b]
+fmap' = fmap
 ```
 or
 ```
-fmap :: (Maybe a -> b) -> [Maybe a] -> [b]
-fmap f xs = f xs = f <$> (const Nothing <$> xs)
+fmap' :: (Maybe a -> b) -> [Maybe a] -> [b]
+fmap' f xs = f xs = f <$> (const Nothing <$> xs)
 ```
-The general type of both of these functions is `fmap :: Functor f => (a -> b) -> f a -> f b`, which is the same as `fmap` in the `Functor` typeclass, so there's no way to say when to use these over the other instances. We'd need a new typeclass:
+The general type of both of these functions is `fmap' :: Functor f => (a -> b) -> f a -> f b`, which is the same as `fmap` in the `Functor` typeclass, so there's no way to say when to use these over the other instances. We'd need a new typeclass:
 ```
-class ProperFunctor f1 f2 where
-    fmap :: (f1 a -> b) -> f1 a -> f2 b
+class Functor' f1 f2 where
+    fmap' :: (f1 a -> b) -> f1 a -> f2 b
 ```
 This would only work for proper subsets of `Hask`.
