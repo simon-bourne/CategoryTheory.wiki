@@ -42,6 +42,7 @@ Order is completely defined.
 A semigroup is a monoid without identity.
 
 ## Morphisms
-A morphism are also know as homomorphism. It's a map between algebraic structures that preserves some selected elements of that structure.
+Morphism are also called homomorphisms. It's a map between algebraic structures that preserves some selected elements of that structure.
+
 ### Example
-An algebraic structure could be '+' over 'Int'. A morphism that preserves addition would have the property `f x + f y == f (x + y). One such morphism would be `f = (*3)` because `3 * x + 3 * y == 3 * (x + y)`.
+An algebraic structure could be `+` over `Integer`. It has the property `f x + f y == f (x + y)`. A morphism that preserves that property is `f = (*3)` because `3 * x + 3 * y == 3 * (x + y)`.
