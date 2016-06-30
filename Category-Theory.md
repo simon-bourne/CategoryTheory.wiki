@@ -7,7 +7,7 @@ Category Theory by Steve Awody.
 # General Concepts
 
 ## The Meaning of `f : A -> B`
-* `f` is a function (arrow).
+* `f` is an arrow.
 * `A` and `B` are objects.
 * The domain of `f` is `A`.
 * The codomain of `f` is `B`.
