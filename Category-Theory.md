@@ -62,4 +62,4 @@ instance Functor' Maybe [] where
     fmap' :: (Maybe a -> Maybe b) -> [a] -> [b]
     fmap' f xs = catMaybes $ fmap (f . Just) xs
 ```
-The type of `fmap'` fits with the more general type of `fmap`, but we'd need a new typeclass to be able to match on the input category to be able to say we're mapping from the `Maybe` subset of `Hask` to the `List` subset of `Hask`. This would only work for proper subsets of `Hask`.
+The type of `fmap'` fits with the more general type of `fmap`, but we'd need a new typeclass to be able to say we're mapping from the `Maybe` subset of `Hask` to the `List` subset of `Hask`. This would only work for proper subsets of `Hask`.
