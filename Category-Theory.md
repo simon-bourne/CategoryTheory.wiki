@@ -1,6 +1,7 @@
 # Good Sources
 
 Category Theory by Steve Awody.
+
 [Math is fun](http://www.mathsisfun.com)
 
 # General Concepts
@@ -11,4 +12,4 @@ Category Theory by Steve Awody.
 * The domain of `f` is `A`.
 * The codomain of `f` is `B`.
 * The range of `f` is a subset of `B`.
-* The domain and codomain `dom(f)` and `cod(f)` are also objects.
+* The domain and codomain, `dom(f)` and `cod(f)`, are also objects (`A` and `B`).
