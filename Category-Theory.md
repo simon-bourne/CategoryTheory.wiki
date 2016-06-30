@@ -33,6 +33,7 @@ Order is completely defined.
 * Arrows `f`, `g`, `h`, ...
 * Composition `. : (a -> b) -> (b -> c)-> (a -> c)`
 * Identity `id : a -> a`
+
 ### Laws
 * `f . (g . h) == (f . g) . h`
 * `f . id == f == id . f`
