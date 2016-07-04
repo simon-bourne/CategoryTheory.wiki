@@ -4,6 +4,8 @@ Category Theory by Steve Awody.
 
 [Math is fun](http://www.mathsisfun.com)
 
+[Category Theory for Computer Scientists](http://www.math.mcgill.ca/triples/Barr-Wells-ctcs.pdf)
+
 # General Concepts
 
 ## The Meaning of `f : A -> B`
@@ -14,11 +16,12 @@ Category Theory by Steve Awody.
 * The range of `f` is a subset of `B`.
 * The domain and codomain, `dom(f)` and `cod(f)`, are also objects (`A` and `B`).
 
-## Injection, Surjection and Bijection
+## Types of Function
+* If S is a subset of T, the inclusion function for S -> T is forall x in S, f(x) = x.
 * Injection maps distinct domain values to distinct codomain values.
-* Bijection is an injection where `range == codomain`.
-* A surjection is where `range == domain`, but many distinct domain values could map to the same codomain value.
+* A surjection is where `range == codomain`, but many distinct domain values could map to the same codomain value.
 These are many (or one) to one functions. You can tell what the input was from the output.
+* Bijection is an injection and a surjection. It's a one to one mapping between every value in the domain to every value in the codomain.
 
 ## Partial and Total Orders
 ### Partial Order
