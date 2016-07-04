@@ -66,3 +66,6 @@ instance Functor' Maybe [] where
     fmap' f xs = catMaybes $ fmap (f . Just) xs
 ```
 The type of `fmap'` fits with the more general type of `fmap`, but we'd need a new typeclass to be able to say we're mapping from the `Maybe` subset of `Hask` to the `List` subset of `Hask`. This would only work for proper subsets of `Hask`.
+
+## Sum and Product Types
+Sum and product types are so called because product types distribute over sum types. E.g. `x (a + b) == xa + xb` basic algebra. If we enumerate the things a type could contain, we get `x, a` or `x, b` on both sides. Whereas `x + ab != (x + a) (x + b)` gives us an `x` or an `a, b` on the left, and on the right, either `x, x`, `x, b`, `a, x` or `a, b`.
